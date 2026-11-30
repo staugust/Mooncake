@@ -1,0 +1,31 @@
+mooncake-store/src/real_client.cpp
+  s_890132e315b9a7::t_7b20e7b6dbe16e 10159-10160,10172-10173
+mooncake-store/src/dummy_client.cpp
+  s_890132e315b9a7::t_7b20e7b6dbe16e 1352-1353,1422-1423
+mooncake-store/include/rpc_service.h
+  s_890132e315b9a7::t_7b20e7b6dbe16e 9,187-251
+mooncake-store/src/rpc_service.cpp
+  s_890132e315b9a7::t_7b20e7b6dbe16e 2123-2289,2375-2420
+mooncake-store/include/master_client.h
+  s_890132e315b9a7::t_7b20e7b6dbe16e 28,875-895
+mooncake-integration/store/store_py.cpp
+  s_890132e315b9a7::t_7b20e7b6dbe16e 2951-2953
+mooncake-store/src/master_client.cpp
+  s_890132e315b9a7::t_7b20e7b6dbe16e 15,407-483,645-775,883-886,896-898,957-961,972,974,992-995,1012-1015,1070-1074,1097-1102,1112-1114,1125-1127,1139-1141,1152-1154,1255-1258,1268-1270,1280-1282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7991ddcdbe6583a47c0b2b1e1d90421b99ea0316",
+  "prompts": {},
+  "sessions": {
+    "s_890132e315b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bce-2a43-7e72-957f-e7eefeeab63b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
