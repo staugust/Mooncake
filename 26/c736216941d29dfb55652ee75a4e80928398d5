@@ -1,0 +1,24 @@
+docs/source/design/datamanager-v2.md
+  s_01ef7ef7cb92a5::t_0478433635c08b 13-28,121-123
+docs/source/design/datamanager-v2-components.svg
+  s_01ef7ef7cb92a5::t_196af8b42542a1 80,87
+  s_01ef7ef7cb92a5::t_2a1cddb79bc8c3 1-2,91,100
+  s_01ef7ef7cb92a5::t_0fcbddc5444105 41,43-44
+  s_01ef7ef7cb92a5::t_0478433635c08b 3-40,42,45-79,81-86,88-90,92-99,101-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26c736216941d29dfb55652ee75a4e80928398d5",
+  "prompts": {},
+  "sessions": {
+    "s_01ef7ef7cb92a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bad-4bb3-7320-9136-999ee34accd2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
