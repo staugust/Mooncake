@@ -1,0 +1,23 @@
+mooncake-store/tests/prefetch_teardown_test.cpp
+  s_890132e315b9a7::t_2a5eaea47eb445 96-99
+mooncake-store/include/dummy_client.h
+  s_890132e315b9a7::t_2a5eaea47eb445 323-324,337-338
+mooncake-store/src/dummy_client.cpp
+  s_890132e315b9a7::t_2a5eaea47eb445 186-187,224-238,247-248,289-303,1356-1357,1383-1384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4133e02aeab147717b170b04627225bb57e935df",
+  "prompts": {},
+  "sessions": {
+    "s_890132e315b9a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bce-2a43-7e72-957f-e7eefeeab63b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
