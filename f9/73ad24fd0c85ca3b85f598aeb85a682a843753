@@ -1,0 +1,20 @@
+docs/source/design/datamanager-v2.md
+  s_01ef7ef7cb92a5::t_f19175f2f775f5 187
+  s_01ef7ef7cb92a5::t_ffb94dee989500 103-186,188-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f973ad24fd0c85ca3b85f598aeb85a682a843753",
+  "prompts": {},
+  "sessions": {
+    "s_01ef7ef7cb92a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22bad-4bb3-7320-9136-999ee34accd2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
